@@ -30,7 +30,7 @@
 
 ## Documentation
 
-Read [the documentation](https://openlv.rs) for how it works, how to use it, and more.
+Read [the documentation](https://openlv.sh) for how it works, how to use it, and more.
 Or [read it directly on github](https://github.com/open-lavatory/open-lavatory/tree/master/docs).
 
 ## Implementations
